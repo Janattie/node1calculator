@@ -1,0 +1,59 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: #f4f6f8;
+  display: flex;
+  justify-content: center;
+  padding: 24px;
+}
+
+.card {
+  width: 100%;
+  max-width: 420px;
+  background: white;
+  border-radius: 14px;
+  padding: 20px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.08);
+}
+
+h1 { margin: 0 0 14px; font-size: 22px; }
+
+.form { display: grid; gap: 12px; }
+label { display: grid; gap: 6px; font-size: 14px; }
+
+input {
+  padding: 10px 12px;
+  border-radius: 10px;
+  border: 1px solid #d8dde3;
+  outline: none;
+  font-size: 14px;
+}
+
+button {
+  padding: 11px 12px;
+  border: 0;
+  border-radius: 10px;
+  cursor: pointer;
+  background: #2f6fed;
+  color: white;
+  font-size: 14px;
+}
+
+.message {
+  margin-top: 14px;
+  padding: 12px;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+.error {
+  background: #ffe6e6;
+  border: 1px solid #ffb3b3;
+  color: #8a1f1f;
+}
+
+.result.normal { background: #e7f7ea; border: 1px solid #b9e6c2; color: #1e6b2d; }
+.result.overweight { background: #fff6db; border: 1px solid #ffe3a3; color: #7a5a00; }
+.result.obese { background: #ffe1e1; border: 1px solid #ffb3b3; color: #8a1f1f; }
+.result.underweight { background: #e6f1ff; border: 1px solid #b8d5ff; color: #134a8a; }

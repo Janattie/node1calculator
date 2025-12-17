@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>BMI Calculator</title>
+  <link rel="stylesheet" href="/style.css" />
+</head>
+<body>
+  <div class="card">
+    <h1>BMI Calculator</h1>
+
+    <form action="/calculate-bmi" method="POST" class="form">
+      <label>
+        Weight (kg)
+        <input
+          type="number"
+          name="weight"
+          step="0.1"
+          min="0"
+          placeholder="e.g. 65"
+          value="<%= values.weight %>"
+          required
+        />
+      </label>
+
+      <label>
+        Height (m)
+        <input
+          type="number"
+          name="height"
+          step="0.01"
+          min="0"
+          placeholder="e.g. 1.70"
+          value="<%= values.height %>"
+          required
+        />
+      </label>
+
+      <button type="submit">Calculate</button>
+    </form>
+
+    <% if (error) { %>
+      <div class="message error"><%= error %></div>
+    <% } %>
+
+    <% if (result) { %>
+      <div class="message result <%= result.cssClass %>">
+        Your BMI is <b><%= result.bmi %></b> — <b><%= result.category %></b>.
+      </div>
+    <% } %>
+  </div>
+</body>
+</html>
+
